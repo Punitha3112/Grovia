@@ -1,0 +1,89 @@
+:root {
+  --bg-page: #ffffff;
+  --bg-surface: #f7fbf8;
+  --bg-surface-deep: #eff7f1;
+  --bg-sidebar: #f2f9f4;
+  --bg-hover: #e5f3ea;
+  --bg-active: #dcfce7;
+
+  --green-primary: #15803d;
+  --green-primary-hover: #166534;
+  --green-accent: #16a34a;
+  --green-soft: #ecfdf5;
+  --green-pill: #e8f7ee;
+  --green-border: #d2e7d8;
+  --green-border-strong: #86efac;
+
+  --text-primary: #0f2417;
+  --text-secondary: #3b5545;
+  --text-muted: #647d6d;
+
+  --border-subtle: #e2eee6;
+  --shadow-xs: 0 1px 2px rgba(15, 36, 23, 0.04);
+  --shadow-sm: 0 2px 6px rgba(15, 36, 23, 0.05);
+  --shadow-md: 0 10px 26px rgba(21, 128, 61, 0.1);
+  --shadow-input: 0 6px 24px rgba(15, 36, 23, 0.07);
+
+  --font-sans: 'Segoe UI Variable', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+textarea {
+  font-family: inherit;
+}
+
+/* Subtle custom scrollbars */
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #cde0d3;
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #a9cbb4;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
